@@ -1,0 +1,24 @@
+{
+  "name": "apply-local",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node app/server.mjs",
+    "test": "node --test app/test/*.test.mjs",
+    "desktop:build": "node scripts/build-desktop.mjs",
+    "desktop": "electron .",
+    "privacy:check": "node scripts/privacy-check.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "electron": "^44.4.5"
+  },
+  "dependencies": {
+    "pdfjs-dist": "^6.3.289"
+  },
+  "main": "desktop/main.cjs",
+  "description": "A private local job search workspace"
+}
